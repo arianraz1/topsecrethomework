@@ -1,0 +1,8 @@
+Overarching idea:
+
+- Create a file handler class that handles a directory of files
+    1. Load all files from a directory into a list
+    2. Expose a read-only view of the loaded file paths
+- Given a file display all of its contents
+    1. Given an identifier (index or filename), locate the path
+    2. Read and return the contents from the disk
